@@ -1,0 +1,3 @@
+Bonjour !
+Bienvenue dans le TP 9.
+Lecture de fichiers en Java.
